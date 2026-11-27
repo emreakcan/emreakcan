@@ -1,7 +1,4 @@
-- 👋 Hi, I'm Emre, based in London, UK!
-- 👀 I’m interested in iOS, Android and Flutter apps.
-- 💞️ I’m looking to collaborate on any mobile project.
-- 📫 Mail me, emrecanakcan1@gmail.com
+- Senior prompt engineer
 
 <!---
 emreakcan/emreakcan is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
